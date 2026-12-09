@@ -53,9 +53,9 @@ log = logging.getLogger("study_assistant")
 APP_TITLE = "AI Study Assistant"
 # Model names can be overridden in the sidebar or with environment variables,
 # so you can switch to newer Gemini models without touching the code.
-DEFAULT_TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
+DEFAULT_TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-3.5-flash")
 DEFAULT_EMBED_MODEL = os.environ.get("GEMINI_EMBED_MODEL", "gemini-embedding-001")
-DEFAULT_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
+DEFAULT_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.5-flash-preview-tts")
 
 EMBED_DIM = 768
 EMBED_BATCH = 32

@@ -1,0 +1,14 @@
+# AI Study Assistant — Python 3.10+ (tested logic on 3.12)
+streamlit>=1.40.0
+google-genai>=1.0.0            # Gemini text, embeddings, TTS (new unified SDK)
+pypdf>=4.0.0                   # PDF text extraction
+python-docx>=1.1.0             # Word documents
+python-pptx>=1.0.0             # PowerPoint generation
+Pillow>=10.1.0                 # video frames (>=10.1 for scalable default font)
+numpy>=1.26
+requests>=2.31
+beautifulsoup4>=4.12           # website text extraction (fallback)
+trafilatura>=1.12              # better main-content extraction for websites
+youtube-transcript-api>=1.0.0  # YouTube captions
+gTTS>=2.5                      # free narration fallback
+imageio-ffmpeg>=0.5            # bundled ffmpeg binary for MP4 encoding
